@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "lease_renewal_agent2": "./agent.py:graph"
+  },
+  "env": ".env"
+}
